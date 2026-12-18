@@ -3,6 +3,7 @@
 Welcome to the complete setup and configuration guide for running the legacy **Canon CanoScan LiDE 25** (and similar 2005–2008 LiDE models) on **Windows 11 (64-bit)** for free.
 
 > **Why this guide exists:** Canon retired official driver updates for the LiDE 25 after Windows 7, and Windows 11's built-in *Windows Fax and Scan* fails with `"No scanners were detected"` because it ignores legacy TWAIN drivers. This walkthrough restores full scanning—including **Canon's original ScanGear preview-and-crop window** and **searchable OCR PDFs**.
+> **Prefer everything on a single scrollable page?** View the **[Single-Page README Guide](../)** on the main repository page.
 
 ---
 
@@ -10,7 +11,7 @@ Welcome to the complete setup and configuration guide for running the legacy **C
 * **Page 1 (Current):** Official Downloads & Windows 11 Driver Installation
 * **Page 2:** [NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings)
 * **Page 3:** [Dual Profiles, OCR & PDF Compression](OCR-Profiles-and-PDF-Compression)
-> **Prefer everything on a single scrollable page?** View the **[Single-Page README Guide](../)** on the main repository page.
+
 
 ---
 
