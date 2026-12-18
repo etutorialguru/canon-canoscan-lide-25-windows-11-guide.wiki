@@ -1,5 +1,13 @@
 # NAPS2 Setup & Best ScanGear Settings
 
+---
+
+## Guide Navigation
+* **Page 1:** Official Downloads & Windows 11 Driver Installation
+* **Page 2(Current):** [NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings)
+* **Page 3:** [Dual Profiles, OCR & PDF Compression](OCR-Profiles-and-PDF-Compression)
+
+
 Because Windows 11's built-in *Windows Fax and Scan* app only recognizes newer WIA drivers, we use **NAPS2 (Not Another PDF Scanner 2)** to connect directly to Canon's TWAIN driver and bring back Canon's original preview-and-crop interface.
 
 ---
