@@ -8,8 +8,9 @@ Welcome to the complete setup and configuration guide for running the legacy **C
 
 ## Guide Navigation
 * **Page 1 (Current):** Official Downloads & Windows 11 Driver Installation
-* **Page 2:** [[NAPS2 Setup & ScanGear Settings|NAPS2-Setup-and-ScanGear-Settings]]
-* **Page 3:** [[Dual Profiles, OCR & PDF Compression|OCR-Profiles-and-PDF-Compression]]
+* **Page 2:** [NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings)
+* **Page 3:** [Dual Profiles, OCR & PDF Compression](OCR-Profiles-and-PDF-Compression)
+
 
 ---
 
@@ -59,4 +60,6 @@ To prevent TWAIN communication errors when scanning:
 
 ---
 
-**Next Step →** Proceed to **[[Page 2: NAPS2 Setup & ScanGear Settings|NAPS2-Setup-and-ScanGear-Settings]]**
+**Next Step →** [Page 2: NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings)
+
+
