@@ -3,9 +3,9 @@
 ---
 
 ## Guide Navigation
-* **Page 1:** Official Downloads & Windows 11 Driver Installation(NAPS2-Setup-and-ScanGear-Settings)
+* **Page 1:** [Official Downloads & Windows 11 Driver Installation](NAPS2-Setup-and-ScanGear-Settings)
 * **Page 2:** [NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings)
-* **Page 3(Current):** [Dual Profiles, OCR & PDF Compression]
+* **Page 3(Current):** Dual Profiles, OCR & PDF Compression
 
 ---
 
