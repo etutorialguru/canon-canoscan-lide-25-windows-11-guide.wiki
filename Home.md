@@ -61,4 +61,5 @@ To prevent TWAIN communication errors when scanning:
 
 **Next Step →** [Page 2: NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings)
 
+---
 
