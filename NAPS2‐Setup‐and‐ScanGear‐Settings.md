@@ -36,5 +36,7 @@ When Canon's **ScanGear CS** window opens, match **Color Mode** and **Output Res
 
 ---
 
-**← Previous:** [Page 1: Driver Installation](Home) &nbsp;|&nbsp; **Next Step →** [Page 3: Dual Profiles, OCR & PDF Compression](OCR-Profiles-and-PDF-Compression)
+**Next Step →** [Page 2: NAPS2 Setup & ScanGear Settings](PASTE_YOUR_FULL_PAGE_2_URL_HERE)
 
+
+---
