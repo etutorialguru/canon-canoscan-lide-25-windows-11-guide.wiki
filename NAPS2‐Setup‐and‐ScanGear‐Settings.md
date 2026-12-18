@@ -36,4 +36,5 @@ When Canon's **ScanGear CS** window opens, match **Color Mode** and **Output Res
 
 ---
 
-**← Previous:** [[Page 1: Driver Installation|Home]] &nbsp;|&nbsp; **Next Step →** [[Page 3: Dual Profiles, OCR & PDF Compression|OCR-Profiles-and-PDF-Compression]]
+**← Previous:** [Page 1: Driver Installation](Home) &nbsp;|&nbsp; **Next Step →** [Page 3: Dual Profiles, OCR & PDF Compression](OCR-Profiles-and-PDF-Compression)
+
