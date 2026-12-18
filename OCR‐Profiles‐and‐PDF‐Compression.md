@@ -56,3 +56,4 @@ You can shrink oversized PDFs directly inside NAPS2 without rescanning the physi
 
 **← Previous:** [Page 2: NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings) &nbsp;|&nbsp; **Back to Start:** [Page 1: Driver Installation](Home)
 
+
