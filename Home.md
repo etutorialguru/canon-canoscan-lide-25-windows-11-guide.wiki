@@ -6,6 +6,8 @@ Welcome to the complete setup and configuration guide for running the legacy **C
 
 > **Prefer everything on a single scrollable page?** View the **[Single-Page README Guide](../)** on the main repository page.
 
+![Canon CanoScan LiDE 25 working on Windows 11 25H2 with NAPS2 and Device Manager](../blob/main/canoscan-lide-25-windows-11-naps2-working.png?raw=true)
+
 ---
 
 ## Guide Navigation
