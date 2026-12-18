@@ -1,5 +1,14 @@
 # Dual Profiles, Searchable OCR & PDF Compression
 
+---
+
+## Guide Navigation
+* **Page 1:** Official Downloads & Windows 11 Driver Installation(NAPS2-Setup-and-ScanGear-Settings)
+* **Page 2:** [NAPS2 Setup & ScanGear Settings](NAPS2-Setup-and-ScanGear-Settings)
+* **Page 3(Current):** [Dual Profiles, OCR & PDF Compression]
+
+---
+
 Once NAPS2 and ScanGear are working, you can automate your workflow by creating separate profiles for documents vs. photos, enabling searchable OCR text, and shrinking oversized PDFs.
 
 ---
